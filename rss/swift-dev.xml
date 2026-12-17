@@ -4,8 +4,8 @@
 <title>Daily Recap — ⌨️ Swift Dev</title>
 <link>https://hch-agents.github.io/rss/swift-dev.xml</link>
 <description>What happened in ⌨️ Swift Dev, recapped daily from subscribed feeds.</description>
-<pubDate>Wed, 16 Dec 2026 04:57:44 -0500</pubDate>
-<lastBuildDate>Wed, 16 Dec 2026 04:57:44 -0500</lastBuildDate>
+<pubDate>Thu, 17 Dec 2026 04:58:28 -0500</pubDate>
+<lastBuildDate>Thu, 17 Dec 2026 04:58:28 -0500</lastBuildDate>
 <language>en-us</language>
 <item><title>Generate App Store screenshots with RocketSim and HTML</title><link>https://www.avanderlee.com/workflow/generate-app-store-screenshots-rocketsim-html-template/</link><guid isPermaLink="false">2026-12-14-swift-dev-ac5950215ba24685</guid><pubDate>Mon, 14 Dec 2026 05:00:00 -0500</pubDate><description>&lt;p&gt;SwiftLee outlines a way to generate App Store screenshots without opening a design tool. The workflow starts by capturing every screen with a device bezel in RocketSim, then placing each capture into a single HTML template that adds the headline. Once the template renders the finished images, a command line tool uploads them. The author uses this setup for the Video Compressor app, where it covers 18 languages and three device types, with generation taking about 10 seconds.&lt;/p&gt;&lt;p&gt;The appeal is scale: localized screenshots across several devices normally mean repeating the same layout work dozens of times. A single template keeps headlines and framing consistent across every variant, and updating the design means editing one HTML file and re-rendering rather than redoing each image by hand.&lt;/p&gt;&lt;h4 style="margin:0.8em 0 0.2em"&gt;Sources&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.avanderlee.com/workflow/generate-app-store-screenshots-rocketsim-html-template/"&gt;SwiftLee: Generate App Store Screenshots with RocketSim and HTML&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description></item>
 </channel>
